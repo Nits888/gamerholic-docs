@@ -1,53 +1,65 @@
-# Neon Pong – Privacy Policy
-
-Last updated: 2025-08-27
-
-This Privacy Policy describes how Neon Pong ("the App"), published by GamerHolic ("we", "our", or "us"), handles information.
-
-We designed Neon Pong to be played without collecting personally identifiable information from you. We do not run our own analytics or advertising in the App.
-
-## What we collect
-- We do not collect personal data (such as name, email, phone, precise location) through the App.
-- We do not use third‑party analytics SDKs.
-- We do not show ads or share data for advertising.
-
-## Services the App integrates
-The App integrates limited third‑party services to enable platform features:
-
-- Google Play Games Services (Achievements/Leaderboards)
-  - Purpose: Sign‑in, achievements, and leaderboards.
-  - Data handled by Google: your Google Play Games profile (Player ID, display name, avatar), gameplay scores/achievements, device and app info needed to provide the service.
-  - We do not receive your email address or access your Google account credentials. Your Play Games data is processed by Google according to Google’s Privacy Policy.
-  - Google Privacy Policy: https://policies.google.com/privacy
-
-- Google Fonts / Fonts Provider
-  - Purpose: Downloading and displaying fonts.
-  - What it means: The system may fetch font files from Google services; standard network requests may include your IP address. We do not access these logs.
-
-## Device permissions and on‑device features
-- Vibration: used for haptic feedback during gameplay.
-- Network: required to sign in to Google Play Games and to retrieve fonts; the App functions offline except for these features.
-- Motion sensors (accelerometer): used on‑device for tilt/parallax controls; readings are processed locally and not transmitted.
-
-## Children’s privacy
-The App is for a general audience and does not target children. We do not knowingly collect personal information from children under 13 (or the age defined by local law). If you believe a child has provided us personal information, contact us and we will address it.
-
-## Data retention
-We do not maintain servers for this App and do not store personal data ourselves. Any data related to achievements and leaderboards is retained by Google under their policies.
-
-## Security
-Because we do not collect or store personal data on our own servers, risks are minimized. Accounts and data managed by Google Play Games are protected by Google’s security measures.
-
-## Your choices
-- You can play without signing in to Google Play Games (achievements/leaderboards will be unavailable).
-- You can manage or remove your Play Games profile data via Google account settings.
-
-## Changes to this policy
-We may update this Privacy Policy as the App evolves. Updates will be posted at this URL with a new “Last updated” date.
-
-## Contact
-For privacy questions, use the developer contact email shown on the app’s Google Play store listing or open an issue in the project’s repository.
-
----
+Neon Pong – Privacy Policy
+Last updated: 2026-01-17
+This Privacy Policy describes how Neon Pong (the “App”), published by GamerHolic (“we”, “our”, or “us”), handles information.
+We designed Neon Pong to respect user privacy. We do not operate our own servers and do not directly collect personally identifiable information such as name, email address, or phone number.
+________________________________________
+Information We Do Not Collect
+•	We do not collect names, email addresses, phone numbers, or precise location.
+•	We do not require account creation.
+•	We do not run our own analytics servers.
+________________________________________
+Advertising
+The App displays optional rewarded advertisements provided by third-party advertising services (such as Google AdMob).
+What this means:
+•	Ads are user-initiated and optional.
+•	Advertising providers may collect limited information (such as device identifiers, approximate location, and diagnostics) to deliver and measure ads.
+•	We do not receive or store this data ourselves.
+Advertising data is processed by the advertising provider according to their privacy policies.
+Google Advertising Privacy Policy:
+https://policies.google.com/privacy
+________________________________________
+Third-Party Services Used
+Google Play Games Services
+Purpose: Sign-in, achievements, and leaderboards
+Data handled by Google: Player ID, display name, avatar, gameplay achievements, device and app information
+We do not access your Google account credentials or email address.
+Google processes this data according to its own privacy policy.
+________________________________________
+Google Ads (AdMob or equivalent)
+Purpose: Display optional rewarded ads
+Data handled by Google: Device identifiers, ad interaction data, approximate location, and diagnostics
+We do not control or store this data.
+________________________________________
+Fonts Provider (Google Fonts / System Fonts)
+Purpose: Display fonts correctly
+Font files may be fetched from Google services. Standard network requests may include your IP address. We do not access or store this information.
+________________________________________
+Device Permissions and On-Device Features
+•	Vibration: Used for haptic feedback during gameplay.
+•	Network Access: Required for ads, Google Play Games Services, and font retrieval. Core gameplay works offline.
+•	Motion Sensors: Used locally for visual or control effects; sensor data is processed on-device and not transmitted.
+________________________________________
+Children’s Privacy
+The App is intended for a general audience and does not specifically target children. We do not knowingly collect personal information from children under 13 (or the age defined by local law).
+If you believe a child has provided personal information, please contact us and we will take appropriate action.
+________________________________________
+Data Retention
+We do not store personal data on our own servers.
+Any data related to ads or Play Games Services is retained by Google according to their policies.
+________________________________________
+Security
+Because we do not maintain our own servers or store personal data, privacy and security risks are minimized. Data managed by Google services is protected by Google’s security measures.
+________________________________________
+Your Choices
+•	You can play the game without watching ads (with reduced optional benefits).
+•	You can opt out of Google Play Games sign-in.
+•	You can manage ad personalization through your Google account settings.
+•	You can remove Play Games data through Google account settings.
+________________________________________
+Changes to This Policy
+We may update this Privacy Policy as the App evolves. Updates will be posted at this URL with an updated “Last updated” date.
+________________________________________
+Contact
+For privacy questions, contact the developer using the email address listed on the Google Play Store page for this App.
 Publisher: GamerHolic
 App: Neon Pong
